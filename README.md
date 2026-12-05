@@ -152,7 +152,7 @@ sebasn09-studio/
 **Setup**
 
 ```bash
-git clone https://github.com/<owner>/sebasn09-studio.git
+git clone https://github.com/sebasn09/sebasn09-studio.git
 cd sebasn09-studio
 
 # JavaScript dependencies (Remotion downloads Chrome Headless Shell on first render)
@@ -258,7 +258,7 @@ Measured on the final render with FFprobe/FFmpeg 9.1. Full evidence:
 | **03 · Artificial Intelligence** — the network learns<br><img src="docs/screenshots/scene-03-artificial-intelligence.jpg" alt="Scene 3 — Artificial Intelligence"> | **04 · The Future** — climax shockwave<br><img src="docs/screenshots/scene-04-the-future.jpg" alt="Scene 4 — The Future"> |
 | **05 · SebasN09** — brand reveal<br><img src="docs/screenshots/scene-05-sebasn09.jpg" alt="Scene 5 — SebasN09"> | **Contact sheet** — one frame per second<br><img src="docs/screenshots/contact-sheet.jpg" alt="Contact sheet, one frame per second"> |
 
-> The rendered MP4 (~55 MB) is not committed to the repository; it can be reproduced with
+> The rendered MP4 (~55 MB) is published in the [v0.1.0 release](https://github.com/sebasn09/sebasn09-studio/releases/tag/v0.1.0) rather than committed; it can also be reproduced with
 > `npm run audio && npm run render`.
 
 ## Lessons learned
