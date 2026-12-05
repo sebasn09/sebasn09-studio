@@ -1,0 +1,42 @@
+{
+  "name": "sebasn09-studio",
+  "version": "1.0.0",
+  "description": "A local, code-driven audiovisual experimentation studio powered by Remotion, Python and AI-assisted development.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "@types/three": "^0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "audio": "node scripts/audio.mjs",
+    "render": "remotion render Experiment001 output/sebasn09_experiment_001.mp4 --codec=h264 --audio-codec=aac --audio-bitrate=320k --crf=16 --pixel-format=yuv420p --image-format=png --gl=angle",
+    "stills": "node scripts/stills.mjs output/stills",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc",
+    "upgrade": "remotion upgrade"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

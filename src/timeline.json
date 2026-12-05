@@ -1,0 +1,29 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 450,
+  "overlap": 12,
+  "scenes": [
+    { "id": "S1-Awakening", "start": 0, "end": 90 },
+    { "id": "S2-Computation", "start": 90, "end": 180 },
+    { "id": "S3-ArtificialIntelligence", "start": 180, "end": 270 },
+    { "id": "S4-TheFuture", "start": 270, "end": 360 },
+    { "id": "S5-SebasN09", "start": 360, "end": 450 }
+  ],
+  "events": {
+    "pulses": [6, 26, 46],
+    "powerOn": 40,
+    "logoLock": 58,
+    "transitions": [90, 180, 270, 360],
+    "clock": { "start": 96, "end": 176, "step": 6 },
+    "dataBursts": [108, 126, 144, 160],
+    "neuralWaves": [192, 208, 224, 240, 254],
+    "kicks": { "start": 270, "end": 358, "step": 15 },
+    "riser": [296, 330],
+    "climax": 330,
+    "convergeStart": 352,
+    "impact": 378,
+    "glint": 404
+  }
+}

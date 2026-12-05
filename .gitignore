@@ -1,0 +1,54 @@
+# ── Dependencies ────────────────────────────────────────────
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pip-cache/
+
+# ── Build output & caches ───────────────────────────────────
+dist/
+build/
+out/
+.cache/
+.remotion/
+*.tsbuildinfo
+.eslintcache
+
+# ── Rendered / generated media (reproducible from source) ───
+output/*
+!output/.gitkeep
+public/soundtrack.wav
+*.mp4
+*.mov
+*.webm
+*.wav
+!docs/**/*.wav
+
+# ── Temporary files ─────────────────────────────────────────
+scaffold-tmp/
+tmp/
+temp/
+*.tmp
+*.log
+npm-debug.log*
+
+# ── Secrets & credentials ───────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# ── Local tooling / editor / OS ─────────────────────────────
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
